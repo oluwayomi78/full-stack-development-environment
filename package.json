@@ -1,15 +1,23 @@
 {
   "name": "full-stack-development-environment",
   "version": "1.0.0",
-  "description": "",
+  "description": "This repository contains step-by-step instructions to set up a **full-stack development environment**. It is designed for web developers to get started with backend and frontend development.",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oluwayomi78/full-stack-development-environment.git"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/oluwayomi78/full-stack-development-environment/issues"
+  },
+  "homepage": "https://github.com/oluwayomi78/full-stack-development-environment#readme",
   "dependencies": {
-    "express": "^5.2.1"
+    "express": "^4.22.1"
   }
 }
